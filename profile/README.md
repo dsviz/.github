@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://dsviz.app/favicon.ico" alt="DSViz Logo" width="72" height="72" />
+<img src="https://dsviz.app/Site_logo.png" alt="DSViz Logo" width="72" height="72" />
 
 # DSViz
 
